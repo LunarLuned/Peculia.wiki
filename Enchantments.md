@@ -10,7 +10,7 @@ Thundering is an enchantment that allows you to strike lightning, as long as it'
 
 Thundering can only be applied to the Mythril Hammer & Mythril Halberd.
 
-Concuss (I-III)
+## Concuss (I-III)
 Concuss is an enchantment that gives the target slowness & blindness after being hit. **Concuss only applies if the user is crouching while using it.**
 
 Concuss can only be applied to the Mythril Hammer & the Mythril Scythe.
