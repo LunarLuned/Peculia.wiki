@@ -3,7 +3,10 @@ Mythril is a crystal/metal type material only found in the End, underneath the i
 
 ## Uses
 ------
-Diamond Armor can be combined with Mythril to make Mythril Armor, which gives a set bonus of extra attack damage and luck, and also has more durability & armor toughness than diamond. It can also attract to players faster than normal items, and if you have Endless Encore installed, can float when thrown.
+All mythril items when thrown glow and slowly fall down, making it easier to find your items if you die, and if they were to be dropped or fall somewhere, you have enough time to figure out how to get them before they fall all the way down.
+
+
+Diamond Armor can be combined with Mythril to make Mythril Armor, which has more durability & armor toughness than diamond. 
 
 Tools & Weapons can be combined into a new tool type that has custom enchantments specific to each, with increased stats as well.
 
@@ -16,6 +19,13 @@ Diamond Sword --> Mythril Claymore
 Diamond Hoe --> Mythril Scythe
 ![image](https://user-images.githubusercontent.com/100322289/170846921-74ad72b2-2d24-4b35-9a05-b84b4dd2e28c.png)
 
+Diamond Shovel --> Mythril Spearel
+![image](https://user-images.githubusercontent.com/100322289/171304081-0c8a5fab-2b9c-4fa2-8b00-d8271d33fdea.png)
+
+Diamond Pickaxe --> Mythril Hammer
+![image](https://user-images.githubusercontent.com/100322289/171303868-e47fa19e-4741-4fef-b311-0f688346007c.png)
+
+
 While being able to do what they were originally able to, each can now also be used for combat, at the tradeoff of being larger, and therefore slower.
 
-Mythril is further planned to be more magical based, but I have no ideas for it AT THE MOMENT so..
+Each mythril item (except the spearel) has their own custom enchantment, and their own uses.
