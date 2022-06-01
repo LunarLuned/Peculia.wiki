@@ -1,16 +1,27 @@
 Peculia adds new enchantments that are as of right now, exclusive to mythril.
+(all enchantments gifs below are shown with the highest level applied.)
 
 ## Echo (I-III)
 Echo is an enchantment that does extra damage to the target that has been hit. The length of the Echoing Damage lasts longer the higher level. **Echo does not apply if you are doing critical hits.**
 
 Echo can only be applied to the Mythril Claymore, and the Mythril Scythe.
 
+https://user-images.githubusercontent.com/100322289/171305690-7a02b011-6792-4a61-8bd6-a16bf7b0abf4.mp4
+
+
 ## Thundering (I-III)
 Thundering is an enchantment that allows you to strike lightning, as long as it's raining.
 
 Thundering can only be applied to the Mythril Hammer & Mythril Halberd.
 
+https://user-images.githubusercontent.com/100322289/171305755-2031ec20-e621-445b-a519-22e8fb15758c.mp4
+
+
 ## Concuss (I-III)
 Concuss is an enchantment that gives the target slowness & blindness after being hit. **Concuss only applies if the user is crouching while using it.**
 
 Concuss can only be applied to the Mythril Hammer & the Mythril Scythe.
+
+https://user-images.githubusercontent.com/100322289/171305555-a51caa54-eb30-49cc-9a75-041ec2a7fcd0.mp4
+
+
