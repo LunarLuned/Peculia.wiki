@@ -32,4 +32,4 @@ Diamond Pickaxe --> Mythril Hammer
 
 While being able to do what they were originally able to, each can now also be used for combat, at the tradeoff of being larger, and therefore slower.
 
-Each mythril item (except the spearel) has their own custom enchantment, and their own uses.
+Each mythril item (except the spearel) has their own custom [Enchantments](https://github.com/LunarLuned/Peculia/wiki/Enchantments), and their own uses.
