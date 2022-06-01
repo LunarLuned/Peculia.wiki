@@ -29,6 +29,9 @@ Diamond Shovel --> Mythril Spearel
 Diamond Pickaxe --> Mythril Hammer
 ![image](https://user-images.githubusercontent.com/100322289/171303868-e47fa19e-4741-4fef-b311-0f688346007c.png)
 
+Mythril Gauntlet (a new item type!)
+![image](https://user-images.githubusercontent.com/100322289/171314248-dac20ecf-d161-46c2-aa91-b1c9b4527d34.png)
+
 
 While being able to do what they were originally able to, each can now also be used for combat, at the tradeoff of being larger, and therefore slower.
 
