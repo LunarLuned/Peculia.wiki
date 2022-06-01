@@ -6,3 +6,7 @@ Here you can find info on all of the good stuff. The real cool stuff. The wackie
 Basically, you can figure out stuff that may not be as obvious here <3
 
 As of right now, the directory goes as follows:
+
+To learn about Mythril, the empowered crystal of the End, [click here](https://github.com/LunarLuned/Peculia/wiki/Mythril-&-Mythril-Uses).
+
+To learn about the custom Enchantments for said Mythril, [click here](https://github.com/LunarLuned/Peculia/wiki/Enchantments).
