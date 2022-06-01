@@ -1,4 +1,8 @@
-Welcome to the Peculia wiki!
+# Welcome to the Peculia wiki!
+
+Peculia is a mod available for 1.19 that adds extra things into the world of minecraft to make more fun content! As of right now Peculia is focusing on the End to add more things to the End, but there will be more for the nether & overworld soon.
 
 Here you can find info on all of the good stuff. The real cool stuff. The wackies.
 Basically, you can figure out stuff that may not be as obvious here <3
+
+As of right now, the directory goes as follows:
