@@ -1,9 +1,13 @@
 # Mythril
 Mythril is a crystal/metal type material only found in the End, underneath the islands.
 
+https://user-images.githubusercontent.com/100322289/171304289-7b4b17ca-0c1b-4e2f-ad02-f5fe02c7a72b.mp4
+
+
 ## Uses
 ------
 All mythril items when thrown glow and slowly fall down, making it easier to find your items if you die, and if they were to be dropped or fall somewhere, you have enough time to figure out how to get them before they fall all the way down.
+
 
 
 Diamond Armor can be combined with Mythril to make Mythril Armor, which has more durability & armor toughness than diamond. 
