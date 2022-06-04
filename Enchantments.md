@@ -24,4 +24,12 @@ Concuss can only be applied to the Mythril Hammer & the Mythril Scythe.
 
 https://user-images.githubusercontent.com/100322289/171305555-a51caa54-eb30-49cc-9a75-041ec2a7fcd0.mp4
 
+## Panicked (I-II)
+Panicked is an enchantment that gives the user speed, hunger & strength after getting to **3 hearts while in combat**.
+
+Panicked is a Chestplate only enchantment.
+
+https://user-images.githubusercontent.com/100322289/172023323-1b52076a-36c1-4a50-8f1b-55e82238f930.mp4
+
+
 
