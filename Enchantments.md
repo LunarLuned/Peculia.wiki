@@ -31,5 +31,11 @@ Panicked is a Chestplate only enchantment.
 
 https://user-images.githubusercontent.com/100322289/172023323-1b52076a-36c1-4a50-8f1b-55e82238f930.mp4
 
+## Shoryuken
+Shoryuken is an enchantment that uppercuts whatever you punch, launching it 3 blocks in the air. (Imagine knockback, but vertical.)
+
+Shoryuken is a Gauntlet only enchantment.
+
+https://user-images.githubusercontent.com/100322289/172062843-167226a6-e8cf-4cec-b064-8ad074caff40.mp4
 
 
