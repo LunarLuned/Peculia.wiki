@@ -24,10 +24,12 @@ Dragonglass is a glass type exclusively available from mixing Glass & Dragon's B
 ![image](https://user-images.githubusercontent.com/100322289/172245180-ec390022-c1f3-44da-8d25-0273ad824ecd.png)
 ![image](https://user-images.githubusercontent.com/100322289/172250727-40841aa9-7a0a-45c1-bd6b-7069bfe433ab.png)
 ![image](https://user-images.githubusercontent.com/100322289/172250790-429b178a-9fc0-4951-9ed7-a81298bb69c3.png)
+![image](https://user-images.githubusercontent.com/100322289/172251154-872f17ee-9cd1-4ead-aea2-e965fde1149c.png)
 
 
 ## Eroded End Stone
 Eroded End Stone is a type of sand in the End, after who knows how long  being blasted by Dragon's Breath. Found in patches all around the End. 
 ![image](https://user-images.githubusercontent.com/100322289/172245472-4ced01aa-d4fa-48ea-90a4-161ee28d9c2d.png)
+![image](https://user-images.githubusercontent.com/100322289/172251271-4b086dcd-cffd-484b-a187-3ac0be868e2f.png)
 
 
