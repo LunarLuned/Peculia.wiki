@@ -22,6 +22,9 @@ Poprock Crystals are a sort of 'foodsource' in the end, able to be mined for the
 ## Dragonglass & Dragonglass Panes
 Dragonglass is a glass type exclusively available from mixing Glass & Dragon's Breath together. Panes can also be made, obviously.
 ![image](https://user-images.githubusercontent.com/100322289/172245180-ec390022-c1f3-44da-8d25-0273ad824ecd.png)
+![image](https://user-images.githubusercontent.com/100322289/172250727-40841aa9-7a0a-45c1-bd6b-7069bfe433ab.png)
+![image](https://user-images.githubusercontent.com/100322289/172250790-429b178a-9fc0-4951-9ed7-a81298bb69c3.png)
+
 
 ## Eroded End Stone
 Eroded End Stone is a type of sand in the End, after who knows how long  being blasted by Dragon's Breath. Found in patches all around the End. 
