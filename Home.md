@@ -13,3 +13,6 @@ As of right now, the directory goes as follows:
 To learn about Mythril, the empowered crystal of the End, [click here](https://github.com/LunarLuned/Peculia/wiki/Mythril-&-Mythril-Uses).
 
 To learn about the custom Enchantments for said Mythril, [click here](https://github.com/LunarLuned/Peculia/wiki/Enchantments).
+
+
+To learn about the current blocks in Peculia, [click here](https://github.com/LunarLuned/Peculia/wiki/Blocks).
