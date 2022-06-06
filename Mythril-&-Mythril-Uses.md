@@ -13,6 +13,7 @@ Once you put 4 Mythril Fragments & 4 Iron Ingots together, you get a Mythril Ing
 
 
 Alternatively, you can remake Mythril Crystals as a building block, and you can make [Mythril Bricks, Mythril Brick Stairs, Slabs, and Walls.](https://github.com/LunarLuned/Peculia/wiki/Blocks#mythril-bricks--walls-stairs--slabs).
+
 ![image](https://user-images.githubusercontent.com/100322289/171316987-4fd48a72-6a93-4dc1-8152-85784e6b2ff9.png)
 ![image](https://user-images.githubusercontent.com/100322289/171317024-e23e0dfb-c3dd-4fc0-8c5f-fbc098c24793.png)
 ![image](https://user-images.githubusercontent.com/100322289/171317043-99c23900-7f34-4aa6-9d7b-f0244cbaf3c6.png)
