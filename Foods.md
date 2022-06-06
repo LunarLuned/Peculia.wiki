@@ -7,7 +7,6 @@ In Peculia, there are new foods planned!
 Poprocks is a food found in the End. They give moderately decent food (1 1/2 bars), the effect Speed for 5 seconds, and a 50% chance to get Weakness every time.
 
 A player can consume poprocks about twice as fast as any other food item in the game (like Dried Kelp).
-![image](https://user-images.githubusercontent.com/100322289/172248541-e324bfac-6064-4a6c-9d16-642253952883.png)
 
 
 
