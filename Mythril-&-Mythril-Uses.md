@@ -4,11 +4,15 @@ Mythril is a crystal/metal type material only found in the End, underneath the i
 https://user-images.githubusercontent.com/100322289/171304289-7b4b17ca-0c1b-4e2f-ad02-f5fe02c7a72b.mp4
 
 By mining Mythril Crystals, the block underneath the islands, you get Mythril Shards. By putting 9 together, you can make a Mythril Fragment.
-![image](https://user-images.githubusercontent.com/100322289/171316804-105767d5-82f8-414b-bbcc-7188350e6051.png)
-Once you put 4 Mythril Fragments & 4 Ender Pearls together, you get a Mythril Ingot.
-![image](https://user-images.githubusercontent.com/100322289/171316871-eef19f41-9496-4246-a385-a8228a193c77.png)
 
-Alternatively, you can remake Mythril Crystals as a building block, and you can make Mythril Bricks, Mythril Brick Stairs, Slabs, and Walls.
+![image](https://user-images.githubusercontent.com/100322289/171316804-105767d5-82f8-414b-bbcc-7188350e6051.png)
+
+Once you put 4 Mythril Fragments & 4 Iron Ingots together, you get a Mythril Ingot.
+
+![image](https://user-images.githubusercontent.com/100322289/172252411-f73da23f-3238-4b8a-ad4c-65d09d16b809.png)
+
+
+Alternatively, you can remake Mythril Crystals as a building block, and you can make [Mythril Bricks, Mythril Brick Stairs, Slabs, and Walls.](https://github.com/LunarLuned/Peculia/wiki/Blocks#mythril-bricks--walls-stairs--slabs).
 ![image](https://user-images.githubusercontent.com/100322289/171316987-4fd48a72-6a93-4dc1-8152-85784e6b2ff9.png)
 ![image](https://user-images.githubusercontent.com/100322289/171317024-e23e0dfb-c3dd-4fc0-8c5f-fbc098c24793.png)
 ![image](https://user-images.githubusercontent.com/100322289/171317043-99c23900-7f34-4aa6-9d7b-f0244cbaf3c6.png)
