@@ -1,0 +1,30 @@
+Peculia adds new blocks into the game that can be for convenience, decoration, or flexing your wealth.
+
+# Mythril Related Blocks
+## Mythril Crystal
+Mythril Crystals are what you mine to get Mythril Shards, the starting piece of Mythril. Found in little comets below End Islands, can also be used as a pillar block, quite shiny! (Is translucent)
+![image](https://user-images.githubusercontent.com/100322289/172243982-913258a7-045a-453b-8020-e84e44e3a13c.png)
+
+## Mythril Bricks (& walls, stairs & slabs)
+Mythril Bricks are made from their Crystal variants, able to be used as a decoration & building block. Once again, quite shiny! (Is also translucent)
+![image](https://user-images.githubusercontent.com/100322289/172244158-a307e7aa-6109-46c7-9219-789de4f3ee0a.png)
+
+## Block of Mythril
+Block of Mythril, made from 9 Mythril Ingots, are the pure metal variant of Mythril Blocks. (The Flex Block TM)
+![image](https://user-images.githubusercontent.com/100322289/172244531-e50722e8-3f97-4149-809e-1a03e6df37fe.png)
+
+# Other End Blocks
+## Poprock Crystal
+Poprock Crystals are a sort of 'foodsource' in the end, able to be mined for the food ['Poprocks'](https://github.com/LunarLuned/Peculia/wiki/Foods). Found typically on the top of End Islands.
+![image](https://user-images.githubusercontent.com/100322289/172245015-5dd0a334-f14a-4a76-8d7d-fed4be2277d5.png)
+
+
+## Dragonglass & Dragonglass Panes
+Dragonglass is a glass type exclusively available from mixing Glass & Dragon's Breath together. Panes can also be made, obviously.
+![image](https://user-images.githubusercontent.com/100322289/172245180-ec390022-c1f3-44da-8d25-0273ad824ecd.png)
+
+## Eroded End Stone
+Eroded End Stone is a type of sand in the End, after who knows how long  being blasted by Dragon's Breath. Found in patches all around the End. 
+![image](https://user-images.githubusercontent.com/100322289/172245472-4ced01aa-d4fa-48ea-90a4-161ee28d9c2d.png)
+
+
