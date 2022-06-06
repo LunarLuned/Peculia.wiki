@@ -14,5 +14,6 @@ To learn about Mythril, the empowered crystal of the End, [click here](https://g
 
 To learn about the custom Enchantments for said Mythril, [click here](https://github.com/LunarLuned/Peculia/wiki/Enchantments).
 
+To learn about the new Food in Peculia, [click here](https://github.com/LunarLuned/Peculia/wiki/Foods).
 
 To learn about the current blocks in Peculia, [click here](https://github.com/LunarLuned/Peculia/wiki/Blocks).
