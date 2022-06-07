@@ -13,7 +13,7 @@ A player can consume poprocks about twice as fast as any other food item in the 
 They can be found on the top of End Islands.
 
 ## Rock Candy
-Rock Candy is a man-made food made from the two End Crystals, Mythril & Poprocks. They give twice the amount of food of Poprocks, Speed for about 7 seconds, but a 80% chance to get Weakness for a few seconds.
+Rock Candy is a man-made food made from the two Mythril & Poprocks. They give twice the amount of food of Poprocks, Speed for about 7 seconds, but a 80% chance to get Weakness for a few seconds.
 
 ![image](https://user-images.githubusercontent.com/100322289/172249437-48ec9a8f-b7b0-4880-acef-328fcf47f345.png)
 
