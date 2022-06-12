@@ -2,6 +2,7 @@
 
 ![peculia](https://user-images.githubusercontent.com/100322289/173211507-c426f67c-485b-4ad8-b8aa-799ccb375d4b.png)
 
+(logo made by Coffee#1691)
 
 Peculia is a mod available for 1.19 that adds extra things into the world of minecraft to make more fun content! As of right now Peculia is focusing on the End to add more things to the End, but there will be more for the nether & overworld soon.
 
