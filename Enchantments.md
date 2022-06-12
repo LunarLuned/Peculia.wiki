@@ -38,4 +38,8 @@ Shoryuken is a Gauntlet only enchantment.
 
 https://user-images.githubusercontent.com/100322289/172062843-167226a6-e8cf-4cec-b064-8ad074caff40.mp4
 
+## Leeching (I-III)
+Leeching is an enchantment that gives the user regeneration for a few seconds at the cost of less attack damage and a debuff on use. (Imagine a Vampirism enchantment, but actually balanced.) 
+
+Leeching is a Scythe only enchantment.
 
