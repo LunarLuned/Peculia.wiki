@@ -11,19 +11,18 @@ Mythril Bricks are made from their Crystal variants, able to be used as a decora
 
 ## Block of Mythril
 Block of Mythril, made from 9 Mythril Ingots, are the pure metal variant of Mythril Blocks. (The Flex Block TM)
-![image](https://user-images.githubusercontent.com/100322289/172244531-e50722e8-3f97-4149-809e-1a03e6df37fe.png)
+![image](https://user-images.githubusercontent.com/100322289/174516004-26245780-2403-4831-ba1c-81d4995f4c7e.png)
 
 # Other End Blocks
 ## Poprock Crystal
 Poprock Crystals are a sort of 'foodsource' in the end, able to be mined for the food ['Poprocks'](https://github.com/LunarLuned/Peculia/wiki/Foods). Found typically on the top of End Islands. Is also recraftable.
-![image](https://user-images.githubusercontent.com/100322289/172245015-5dd0a334-f14a-4a76-8d7d-fed4be2277d5.png)
+![image](https://user-images.githubusercontent.com/100322289/174516118-ae066b3f-ecf0-409e-9114-2858e9c706eb.png)
 ![image](https://user-images.githubusercontent.com/100322289/174515102-ed7165b3-22df-4060-951f-d44714a255f2.png)
 
 
 ## Poprock Bricks (& walls, stairs, chiseled & slabs)
 Poprock Bricks are made from their Crystal variants, able to be used as a decoration & building block.
-![image](https://user-images.githubusercontent.com/100322289/174515201-4f7871f1-0fdd-4827-9c86-8eecceabece8.png)
-![image](https://user-images.githubusercontent.com/100322289/174515317-d28325ca-6191-40b7-8b96-ca720c677817.png)
+![image](https://user-images.githubusercontent.com/100322289/174516138-f457a4d2-7ec1-4650-92d0-f1eaa60e05b8.png)
 
 
 ## Dragonglass & Dragonglass Panes
