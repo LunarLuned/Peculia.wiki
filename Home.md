@@ -1,6 +1,6 @@
 # Welcome to the Peculia wiki!
 
-![peculia](https://user-images.githubusercontent.com/100322289/173211507-c426f67c-485b-4ad8-b8aa-799ccb375d4b.png)
+![Peculia Beta Logo](https://user-images.githubusercontent.com/100322289/175799343-2048ebc4-410f-434d-ab83-8c246bd6b86f.png)
 
 (logo made by Coffee#1691)
 
