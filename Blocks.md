@@ -38,12 +38,26 @@ Eroded End Stone is a type of sand in the End, after who knows how long  being b
 ![image](https://user-images.githubusercontent.com/100322289/172245472-4ced01aa-d4fa-48ea-90a4-161ee28d9c2d.png)
 ![image](https://user-images.githubusercontent.com/100322289/172251271-4b086dcd-cffd-484b-a187-3ac0be868e2f.png)
 
-## Sill & Siltar
-(Not fully implemented/not done yet as of Beta 1.3)
-Sill and Siltar are generating mud-tar-like mix in the End. Sill is a block, resembling mud, and Siltar is a liquid, more resembling tar.
+## Sill
+Sill is a mud-tar-like mix in the End.
 ![image](https://user-images.githubusercontent.com/100322289/174515478-b6d9cb1d-cabd-4a75-af29-682e5bf90903.png)
 
 ## Sill Bricks (& walls, stairs, chiseled & slabs)
-(Not currently obtainable as of Beta 1.3)
 Sill Bricks are made from their more messy, muddy variant, able to be used as a decoration & building block.
 ![image](https://user-images.githubusercontent.com/100322289/174515794-e81f9f18-d630-4b7d-9289-8f40bf0b9554.png)
+
+## Dark Purpur (& walls, stairs, chiseled & slabs)
+Dark Purpur is a block made from Purpur and Black Dye, able to be used as a decoration & building block.
+![image](https://user-images.githubusercontent.com/100322289/177057058-f99b5a71-4655-45a5-a23b-b1171c3f04be.png)
+![image](https://user-images.githubusercontent.com/100322289/177057085-1d4bda9b-2959-4c76-8634-2d0073e82977.png)
+
+
+## Condensed Void
+Condensed Void is a dangerous block that generates underneath the End Islands.
+![image](https://user-images.githubusercontent.com/100322289/177057112-0b6bb53b-1c0b-49ae-8620-958fd905b4a7.png)
+You can bottle them up to craft Void Lamps.
+
+## Void Lamp
+Void Lamp is a lamp block made by bottled up void. Good for decoration!
+![image](https://user-images.githubusercontent.com/100322289/177057149-6d61ee20-ac0a-4839-9c2a-53d99905e8a2.png)
+![image](https://user-images.githubusercontent.com/100322289/177057160-35a06408-c061-4edc-b2e6-eca2494a086d.png)
