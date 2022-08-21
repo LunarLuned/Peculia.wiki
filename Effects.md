@@ -68,7 +68,7 @@ Void Touched is a negative effect that amplifies the damage the affected will ta
 Currently, the ways of being Void Touched is 
 1. Walking in Condensed Void / interacting with Condensed Void
 2. getting hit by a Void Touched Mythical Blade
-3. Overusing the Echoing Mirror while it's on cooldown.
+3. Using the Echoing Mirror while you have Anchored.
 
 w/ out Void Touched, 6 block fall
 
