@@ -1,7 +1,7 @@
 # Mythril
 Mythril is a crystal/metal type material only found in the End, underneath the islands.
 
-https://user-images.githubusercontent.com/100322289/171304289-7b4b17ca-0c1b-4e2f-ad02-f5fe02c7a72b.mp4
+![ezgif-3-93f7380858](https://user-images.githubusercontent.com/100322289/185810784-699422a4-0d92-45bd-aa4f-a239f69d0ef9.gif)
 
 By mining Mythril Crystals, the block underneath the islands, you get Mythril Shards. By putting 9 together, you can make a Mythril Fragment.
 
@@ -10,7 +10,6 @@ By mining Mythril Crystals, the block underneath the islands, you get Mythril Sh
 Once you put 4 Mythril Fragments & 4 Iron Ingots together, you get a Mythril Ingot.
 
 ![image](https://user-images.githubusercontent.com/100322289/185810473-a0547c4e-9c66-457b-bad5-be98a6e9df97.png)
-
 
 Alternatively, you can remake Mythril Crystals as a building block, and you can make [Mythril Bricks, Mythril Brick Stairs, Slabs, and Walls.](https://github.com/LunarLuned/Peculia/wiki/Blocks#mythril-bricks--walls-stairs--slabs).
 
@@ -27,6 +26,10 @@ Alternatively, you can remake Mythril Crystals as a building block, and you can 
 ------
 All mythril items when thrown glow and slowly fall down, making it easier to find your items if you die, and if they were to be dropped or fall somewhere, you have enough time to figure out how to get them before they fall all the way down.
 
+With Mythril Ingots and an Echo Shard, you can make an Empty Mirror, which can then make an Echoing Mirror.
+![image](https://user-images.githubusercontent.com/100322289/185810626-68055a77-6a05-45a3-a1ed-009ed5a9f45d.png)
+
+![ezgif-3-a0facf02ce](https://user-images.githubusercontent.com/100322289/185810730-bb26678d-1de7-4df5-9964-87036e5d1ee8.gif)
 
 
 Diamond Armor can be combined with Mythril to make Mythril Armor, which has more durability & armor toughness than diamond. 
