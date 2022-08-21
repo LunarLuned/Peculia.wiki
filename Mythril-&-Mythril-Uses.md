@@ -30,26 +30,31 @@ All mythril items when thrown glow and slowly fall down, making it easier to fin
 
 
 Diamond Armor can be combined with Mythril to make Mythril Armor, which has more durability & armor toughness than diamond. 
+![image](https://user-images.githubusercontent.com/100322289/185810551-58a3d89a-fc64-4cf8-b9a7-9b09a847bbf5.png)
+
 
 Tools & Weapons can be combined into a new tool type that has custom enchantments specific to each, with increased stats as well.
 
 Diamond Axe --> Mythril Halberd
-![image](https://user-images.githubusercontent.com/100322289/170846909-305a525c-f005-42f1-8025-1996625933f3.png)
+
+![image](https://user-images.githubusercontent.com/100322289/185810510-f1f02b85-be46-4a09-a67f-e061b919adaf.png)
 
 Diamond Sword --> Mythril Claymore
-![image](https://user-images.githubusercontent.com/100322289/170846903-8b5904d1-4827-42fa-af3c-de1b36720ddf.png)
+
+![image](https://user-images.githubusercontent.com/100322289/185810504-c3956189-5dd7-4fb0-82f0-795e30081270.png)
 
 Diamond Hoe --> Mythril Scythe
-![image](https://user-images.githubusercontent.com/100322289/170846921-74ad72b2-2d24-4b35-9a05-b84b4dd2e28c.png)
+
+![image](https://user-images.githubusercontent.com/100322289/185810520-963728f8-f54a-47c6-ba1b-7013a73fd5e5.png)
 
 Diamond Shovel --> Mythril Spearel
-![image](https://user-images.githubusercontent.com/100322289/171304081-0c8a5fab-2b9c-4fa2-8b00-d8271d33fdea.png)
+
+![image](https://user-images.githubusercontent.com/100322289/185810530-f69bf8d4-2794-460b-b971-0e860b4348c1.png)
 
 Diamond Pickaxe --> Mythril Hammer
-![image](https://user-images.githubusercontent.com/100322289/171303868-e47fa19e-4741-4fef-b311-0f688346007c.png)
 
-Mythril Gauntlet (a new item type!)
-![image](https://user-images.githubusercontent.com/100322289/171314248-dac20ecf-d161-46c2-aa91-b1c9b4527d34.png)
+![image](https://user-images.githubusercontent.com/100322289/185810538-f38b165b-34b5-4746-a268-d3db27f896cd.png)
+
 
 
 While being able to do what they were originally able to, each can now also be used for combat, at the tradeoff of being larger, and therefore slower.
