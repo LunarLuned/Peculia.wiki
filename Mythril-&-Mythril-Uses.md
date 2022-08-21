@@ -5,11 +5,11 @@ https://user-images.githubusercontent.com/100322289/171304289-7b4b17ca-0c1b-4e2f
 
 By mining Mythril Crystals, the block underneath the islands, you get Mythril Shards. By putting 9 together, you can make a Mythril Fragment.
 
-![image](https://user-images.githubusercontent.com/100322289/171316804-105767d5-82f8-414b-bbcc-7188350e6051.png)
+![image](https://user-images.githubusercontent.com/100322289/185810467-7f088212-de9e-4022-9fd8-84c0e4b8e54d.png)
 
 Once you put 4 Mythril Fragments & 4 Iron Ingots together, you get a Mythril Ingot.
 
-![image](https://user-images.githubusercontent.com/100322289/172252411-f73da23f-3238-4b8a-ad4c-65d09d16b809.png)
+![image](https://user-images.githubusercontent.com/100322289/185810473-a0547c4e-9c66-457b-bad5-be98a6e9df97.png)
 
 
 Alternatively, you can remake Mythril Crystals as a building block, and you can make [Mythril Bricks, Mythril Brick Stairs, Slabs, and Walls.](https://github.com/LunarLuned/Peculia/wiki/Blocks#mythril-bricks--walls-stairs--slabs).
