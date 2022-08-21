@@ -4,7 +4,8 @@ Gauntlets are a completely new item type that do lower damage than normal weapon
 ![image](https://user-images.githubusercontent.com/100322289/173240032-914cb5ca-a68f-4c84-a558-2544bb022754.png)
 
 ### Iron Gauntlet
-![image](https://user-images.githubusercontent.com/100322289/173240087-1bc2cd99-cdd6-4fbd-8dd8-8c2a4e635a70.png)
+![image](https://user-images.githubusercontent.com/100322289/185810370-a9a04f0e-f4c5-4bee-9020-eff7ed470999.png)
+
 
 ### Golden Gauntlet
 ![image](https://user-images.githubusercontent.com/100322289/173240121-06d11c72-890d-4293-b1d5-c8e2c16cc950.png)
