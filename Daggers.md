@@ -20,6 +20,8 @@ The Sacrificial Dagger can be found in Bastion Treasures, and can be upgraded wi
 ### Mythical Blade
 The Mythical Blade can be found in End Cities, and can be upgraded with gold to be Gilded, or upgraded with dipping it in Condensed Void-- to make it Void Touched, an effect that makes the person affected take more damage, sort of as an inverse resistance.
 
+![ezgif-3-a51d6229c6](https://user-images.githubusercontent.com/100322289/185810885-12162d06-de7f-49ea-9fc3-e519bd99320b.gif)
+
 ![image](https://user-images.githubusercontent.com/100322289/185808720-27a711f2-1742-459a-8053-0d538b88a03c.png)
 ![image](https://user-images.githubusercontent.com/100322289/185808730-65ab47b9-a38d-4128-a1f8-d5cfbb3f000d.png)
 ![image](https://user-images.githubusercontent.com/100322289/185808733-4a820200-59b6-46e4-b75c-71574823a6dc.png)
