@@ -18,8 +18,8 @@ Concuss is an enchantment that gives the target slowness & blindness after being
 Concuss can only be applied to the Mythril Hammer & the Mythril Scythe.
 
 
-## Panicked (I-II)
-Panicked is an enchantment that gives the user speed, hunger & strength after getting to **3 hearts while in combat**.
+## Determined (I-II)
+Determined is an enchantment that makes the user take less damage and regenerate when hitting enemies after getting to **5 hearts while in combat**.
 
 Panicked is a Chestplate only enchantment.
 
