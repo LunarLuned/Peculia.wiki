@@ -20,4 +20,8 @@ To learn about the custom Enchantments for said Mythril, [click here](https://gi
 
 To learn about the new Food in Peculia, [click here](https://github.com/LunarLuned/Peculia/wiki/Foods).
 
+To learn about the current status effects in Peculia, [click here](https://github.com/LunarLuned/Peculia/wiki/Effects).
+
 To learn about the current blocks in Peculia, [click here](https://github.com/LunarLuned/Peculia/wiki/Blocks).
+
+To learn about the Dimensional Daggers, mysterious weapons left behind in each world, [click here](https://github.com/LunarLuned/Peculia/wiki/Daggers).
