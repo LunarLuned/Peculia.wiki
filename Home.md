@@ -25,3 +25,7 @@ To learn about the current status effects in Peculia, [click here](https://githu
 To learn about the current blocks in Peculia, [click here](https://github.com/LunarLuned/Peculia/wiki/Blocks).
 
 To learn about the Dimensional Daggers, mysterious weapons left behind in each world, [click here](https://github.com/LunarLuned/Peculia/wiki/Daggers).
+
+
+![Ol1Tcf8](https://user-images.githubusercontent.com/100322289/186327054-b2a4e596-f66e-4c2c-858c-549618f17d49.png)
+
