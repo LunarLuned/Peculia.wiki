@@ -1,7 +1,7 @@
 The Dimensional Daggers are a new item type that do lower damage than normal weapons, but have fast attack speeds and can be upgraded from the world around them. They can only be found in structures in their respectable dimension, however.
 
 ### Copper Cleaver
-The Copper Cleaver can be found in Ancient Cities and Desert Pyramids, and can be upgraded with gold to be made into it's rose gold counterpart, and (currently, charged daggers can only be found in ancient cities, not upgraded. Sorry for the inconvenience!)
+The Copper Cleaver can be found in Ancient Cities and Desert Pyramids, and can be upgraded with gold to be made into it's rose gold counterpart, and can be charged by right clicking the dagger onto charged ferrock.
 The Charged upgrade will give the enemy attacked 'Electrocuted', an effect that you take damage from unless you are crouching.
 
 ![image](https://user-images.githubusercontent.com/100322289/185808466-c7c42e06-0cbb-4e58-a050-efec2c907665.png)
